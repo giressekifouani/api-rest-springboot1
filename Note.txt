@@ -1,0 +1,19 @@
+DEVELOPPEMENT API REST AVEC SPRING BOOT - POSTGRESQL
+
+
+1. Création du projet avec Spring Initializr (start.spring.io)
+    - Option : projet Maven, langage : Java, Spring boot version stable
+    - Dépendance : Spring Web, Spring security, Spring Data JPA, PostgreSQL Driver
+    Ensuite génération du projet en dossier zip; dezipper et ouvrir le projet dans l'IDE IntelliJ en ouvrant le fichier pom.xml
+2. Execusion du projet
+    Si maven n'est pas installer dans la variable d'environnement, un projet créer via Spring Initializr
+    importe dans maven en executant dans le dossier du proejt par .\mvnw spring-boot:run
+
+3. Database postgreSQL
+    - Création de la base de données sous postgreSQl
+    - Pas besoin de création manuelle de table de données
+    - Avec Spring Boot et JPA/Hibernate en utilisant @Entity et @Table pour créer automatiquement les tables
+
+    ddl-auto=update → Hibernate crée ou met à jour automatiquement les tables selon tes entités (User, etc.).
+
+    show-sql=true → Affiche les commandes SQL dans la console pour vérifier ce qui se passe.
